@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <title>Je voulais être Rolling Stones</title>
+        <link rel="stylesheet" href="indexstyle.css">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Ruluko&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Raleway:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+        <script src="script.js" defer></script>
+        
+    </head>    
+      <body>                                                               
+<!--LOADING PAGE-->
+             <div class="loading">
+             <div class="loading-container">
+             <div id="titre"><p>Je voulais être</p></div>
+             <div id="titre2"><p>Rolling Stones</p></div>              
+             <div class="number">
+             <span id="loadCount">0</span><span>%</span></div>
+             <div id="bar">
+             <div id="progress"></div>             
+            </div></div></div>
+<!--HEADER-->
+    <header>    
+<!--DIV-VIDEO-->                  
+            <div><video id="tag" src=./videos/Brochure.mp4 width=1000px type="video/mp4"></video></div>        
+<!--BOUTON PAGE SUIVANTE-->  
+            <div><a href="javascript:vidplay()"><button id="Button"><img class="fleche" src="./logos-images-liens/suivant.png">Suivant</button></a></div>            
+<!--JPG REMPLACEMENT VIDEO-->  
+             <div><img class="remplacement_video" src="./logos-images-liens/brochure.jpg" width=500px></div>    
+<!--LIEN TEASER-->
+             <div class="lienteaser"><h2><main>            
+               <div class="emotion_box">
+                 <div><img src="./logos-images-liens/tv-off.png">
+                     <img src="./logos-images-liens/tv-on.png">
+                 <div class="click"><a href="teaser.html"><img src="./logos-images-liens/tv-on.png"></a></div>                            
+               </main></h2></div>           
+<!--LIEN FB-->
+          <div><h3><main>            
+               <div class="emotion_box">
+                 <div><img src="./logos-images-liens/fb-off.png">
+                     <img src="./logos-images-liens/fb-on.png">
+                 <div class="click"><a href="https://www.facebook.com/@ManRockShow"><img src="./logos-images-liens/fb-on.png"></a></div>                              
+               </main></h3></div>
+<!--LIEN YOUTUBE-->
+           <div><h4><main>            
+               <div class="emotion_box">
+                 <div><img src="./logos-images-liens/youtube-off.png">
+                     <img src="./logos-images-liens/youtube-on.png">
+                 <div class="click"><a href="https://www.youtube.com/@ManRockShow"><img src="./logos-images-liens/youtube-on.png"></a></div>                              
+              </main></h4></div>  
+           </main>
+<!--LIEN MAIL-->
+           <div><h5><main>            
+               <div class="emotion_box">
+                 <div><img src="./logos-images-liens/mail-off.png">
+                     <img src="./logos-images-liens/mail-on.png">
+                 <div class="click"><a href="mailto:emmason@orange.fr"><img src="./logos-images-liens/mail-on.png"></a></div>                              
+               </main></h5></div>        
+<!--Revenir à la brochure--> 
+            <div><h6><main>            
+               <div class="emotion_box">
+                 <div><img src="./logos-images-liens/flyer-off.png">
+                     <img src="./logos-images-liens/flyer-on.png">
+                 <div class="click"><a href="index.html"><img src="./logos-images-liens/flyer-on.png"></a></div>                              
+               </main></h6></div>
+<!--CADRAN TV-->
+        <div><video autoplay muted loop class="miniature-video" src="./videos/Video-TV.mp4"></video></div>
+                <div><img class="tv" src="./logos-images-liens/video-tv.png">     
+               </main></div>
+            </div>             
+        </div>       
+    </header>
+    </body>
+</html>

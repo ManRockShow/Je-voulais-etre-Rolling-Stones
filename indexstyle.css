@@ -1,0 +1,252 @@
+@media (max-width: 1000px) {
+	* {
+		box-sizing: border-box;
+	}
+} 
+@import url('https://fonts.googleapis.com/css2?family=Racing+Sans+One&family=Ruluko&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Ruluko&display=swap');
+body {
+    font-family: "Ruluko", sans-serif; 
+    font-family: "Racing Sans One", sans-serif;   
+    font-style: normal;
+    overflow: hidden;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    box-sizing: border-box;
+    background-color: rgb(15, 15, 15);
+}
+@keyframes glow {
+    from {
+    text-shadow: 0 0 1px white, 0 0 2px rgb(252, 242, 190), 0 0 4px rgb(250, 232, 75);
+    }
+    to {
+    /*text-shadow: 0 0 2px white, 0 0 4px rgb(196, 196, 196);*/
+    }
+}
+/*CHARGEMENT PAGE LOADING*/
+#titre {
+    position: absolute;
+    font-family: "Racing Sans One", sans-serif;
+    font-size: 41px;
+    font-style: normal;
+    line-height: 1;    
+    letter-spacing: -5;
+    text-align: center;
+    animation: glow 1s ease-in-out infinite alternate;
+    color: white; 
+    text-shadow: #bbb (2,1,1,15);
+    position: absolute;
+    left: 50%;
+    top:  50%;
+    transform: translate(-50%, -170%);
+}
+#titre2 {
+    position: absolute;
+    font-family: "Racing Sans One", sans-serif;
+    font-size: 60px;
+    font-style: normal;
+    line-height: 1;    
+    letter-spacing: -5;
+    text-align: center;
+    animation: glow 1s ease-in-out infinite alternate;
+    color: white; 
+    text-shadow: #bbb (2,1,1,15);
+    position: absolute;
+    left: 50%;
+    top:  50%;
+    transform: translate(-50%, -100%);
+}
+.loading { 
+    position: absolute;  
+    margin-top: auto;
+    margin-left: auto;
+    height: 100vh;
+    width: 100vw;
+    background: rgb(19, 19, 19);
+    transition: 0.5s;
+    z-index: 10;
+}
+.loading-container {
+    position: absolute;
+    margin-top: auto;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -70%);
+    font-family: "Ruluko", sans-serif;
+    color: white;
+    font-size: 2vw;
+    text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.3), 
+    5px 5px 170px rgb(255, 255, 255, 0.5);
+    z-index: 1000;
+}
+.number {
+    width: 100%;
+    text-align: center;
+}
+#bar {
+    margin-top: 10px;
+    margin-left: 0px;
+    width: 200px;
+    height: 4px;
+    border: 1px solid white;
+    box-shadow: 12px 12px 15px rgba(0, 0, 0, 0.3), 15px 15px 170px rgb(255, 255, 255, 0.5);
+    box-decoration-break: clone;
+}
+#progress { 
+    margin-top: 0px;
+    margin-left: 0px;
+    background: rgb(161, 0, 0);
+    width: 0%;
+    height: 100%;
+}
+/*VIDEO*/
+#tag {
+    position: absolute;
+    left: 50%;
+    top:  50%;
+    transform: translate(-50%, -50%);
+    opacity: 1;    
+    z-index: 0;
+    filter:contrast(80%);
+}
+/* Le bouton SUIVANT*/
+header button {
+    position:absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(1080%, -50%);
+    width: 50px;
+    height: 5px;
+    background-color: rgb(15, 15, 15);
+    border: none;
+    border-radius:2rem;
+    cursor:pointer;
+     font-family: "Ruluko", sans-serif;
+    font-size: 12px;
+    color: white;
+    text-justify: auto;
+    max-inline-size: 100%;
+    block-size: auto;
+    aspect-ratio: 2/1;
+    object-fit: contain;
+    object-position:100%;    
+    z-index: 0;
+}
+/* FLECHE */
+.fleche {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-45px, -37px);
+    width: 80px;
+    height: 80px;
+    opacity: 0.95;
+    z-index: -1;
+}
+/*REMPLACEMENT BROCHURE*/
+.remplacement_video {
+    position:absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-500px, -374px);     
+    filter: contrast(80%);
+    opacity: 1;
+    z-index: -1;      
+}
+/* JPG TV */
+.tv { 
+    position: absolute;  
+    top: 50%;
+    left: 50%;
+    transform: translate(130px, -380px);    
+    opacity: 1;   
+    width: 300px;
+    height: auto;  
+    z-index: -2; 
+}
+/* MINIATURE VIDEO */
+.miniature-video {
+    position: absolute;  
+    top: 45%;
+    left: 50%;
+    transform: translate(130px, -275px);   
+    width: 280px;
+    height: auto;
+    opacity: 1;  
+    filter: contrast(85%);
+    z-index: -3; 
+}
+/* Icone PLAY */
+h2 main {
+    position: absolute;  
+    top: 50%;
+    left: 50%;
+    transform: translate(103px, -575px);  
+    z-index: -1;
+}
+/* Icone FB */
+h3 main {
+    position: absolute;  
+    top: 50%;
+    left: 50%;
+    transform: translate(-30px, -370px);   
+    z-index: -1;
+}
+/* Icone YOUTUBE */
+h4 main {
+    position: absolute;  
+    top: 50%;
+    left: 50%;
+    transform: translate(246px, -370px);   
+    z-index: -1;
+}
+/* Icone MAIL */
+h5 main {
+    position: absolute;  
+    top: 50%;
+    left: 50%;
+    transform: translate(106px, -220px);  
+    z-index: -1;
+}
+/* Icone FLYER */
+h6 main {
+    position: absolute;  
+    top: 50%;
+    left: 50%;
+    transform: translate(103px, -80px);  
+    z-index: -1;}
+main { 
+    display: block;
+    position: absolute;      
+    width: 140px;
+    margin-top: 300px;
+    margin-left: 100px;     
+}
+.emotion_box {    
+    position:relative;
+    margin-top: 0px;
+    margin-left: 0px;    
+}
+.emotion_box img {    
+    width: 140px;    
+}
+.emotion_box img:nth-child(2) {    
+    position: absolute;
+    right: 0px;
+    opacity: 0;
+    transition: opacity ease 0.6s;
+    -webkit-transition: opacity ease 0.6s;
+    -moz-transition: opacity ease 0.6s;
+    -ms-transition: opâcity ease 0.6s;
+    -o-transition: opacity ease 0.6s;
+}
+.emotion_box:hover img:nth-child(2) {    
+    opacity: 1;
+}
+.click {    
+    position: relative;
+    margin-top: -148px;
+    margin-left: 0px;
+    opacity: 0;
+}
